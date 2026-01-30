@@ -20,6 +20,108 @@
       --hero-dark:#07121f;
     }
 
+/* BRAND LOGO */
+.brand-logo{
+  height: 90px;          /* 🔥 LARGE logo */
+  width: auto;
+  max-width: 100%;
+  display: block;
+  transition: transform .2s ease;
+}
+
+/* subtle hover */
+.brand-logo:hover{
+  transform: scale(1.04);
+}
+/* Tablet */
+@media (max-width: 992px){
+  .brand-logo{
+    height: 70px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 576px){
+  .brand-logo{
+    height: 56px;
+  }
+}
+
+
+
+.whatsapp-float{
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  width: 56px;
+  height: 56px;
+  background: #25D366;
+  color: #fff;
+  border-radius: 50%;
+  display: flex;                 /* ✅ better than grid */
+  align-items: center;           /* ✅ vertical center */
+  justify-content: center;       /* ✅ horizontal center */
+  font-size: 26px;
+  line-height: 1;                /* ✅ IMPORTANT */
+  overflow: visible;             /* ✅ prevent clipping */
+  box-shadow: 0 18px 40px rgba(0,0,0,.3);
+  z-index: 9999;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+
+/* ICON FIX */
+.whatsapp-float i{
+  line-height: 1;                /* ✅ prevents cut */
+  display: block;
+}
+
+/* Hover */
+.whatsapp-float:hover{
+  transform: scale(1.08);
+  box-shadow: 0 24px 55px rgba(0,0,0,.4);
+}
+
+/* =========================
+   TABLET
+========================= */
+@media (max-width: 992px){
+  .whatsapp-float{
+    width: 52px;
+    height: 52px;
+    font-size: 24px;
+    right: 18px;
+    bottom: 18px;
+  }
+}
+
+/* =========================
+   MOBILE
+========================= */
+@media (max-width: 576px){
+  .whatsapp-float{
+    width: 48px;
+    height: 48px;
+    font-size: 22px;
+    right: 14px;
+    bottom: 14px;
+  }
+}
+
+/* =========================
+   VERY SMALL PHONES
+========================= */
+@media (max-width: 400px){
+  .whatsapp-float{
+    width: 44px;
+    height: 44px;
+    font-size: 20px;
+    right: 12px;
+    bottom: 12px;
+  }
+}
+
+
+
     *{ box-sizing:border-box; }
     html{ scroll-behavior:smooth; }
     body{
@@ -34,15 +136,20 @@
     }
     img, video{ max-width:100%; height:auto; display:block; }
 
-    section{ scroll-margin-top: 92px; }
+   
     .container{ width:min(1120px, 92%); margin:0 auto; }
-    .section{ padding: 90px 0; }
+    .section{ padding: 40px 0; }
     .section-head{ margin-bottom: 22px; }
     .section-head h2{
       margin: 0 0 6px;
       font-size: clamp(1.5rem, 1.2rem + 1vw, 2.2rem);
     }
     .muted{ color: var(--muted); }
+
+  
+.title-green{
+  color: #49a942;
+}
 
     /* =========================
        NAVBAR (RESPONSIVE)
@@ -105,6 +212,7 @@
       list-style:none;
       margin:0;
       padding:0;
+      
     }
     .nav-links a{
       text-decoration:none;
@@ -216,6 +324,222 @@
       box-shadow: 0 22px 45px rgba(0,0,0,.45);
     }
 
+
+
+
+   
+
+/* =========================
+   HERO (Like Screenshot)
+   ========================= */
+.hero-clean{
+  padding: 0;
+  background: #f7fbff;
+}
+
+.hero-clean-wrap{
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: stretch;
+  min-height: 520px;
+}
+
+/* LEFT */
+.hero-clean-left{
+  padding: 70px 10px 70px 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.hero-kicker{
+  margin: 0 0 14px;
+  font-weight: 900;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-size: .9rem;
+  /* your brand colors */
+  color: var(--green);
+}
+
+.hero-clean-title{
+  margin: 0 0 18px;
+  font-weight: 950;
+  letter-spacing: -0.8px;
+  line-height: 1.05;
+  font-size: clamp(2.1rem, 1.4rem + 2.3vw, 3.4rem);
+  color: var(--text);
+}
+
+.hero-grad{
+  background: linear-gradient(90deg, var(--blue), var(--green));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.hero-clean-text{
+  margin: 0 0 28px;
+  color: var(--muted);
+  font-size: 1.05rem;
+  line-height: 1.9;
+  max-width: 640px;
+}
+
+/* button like sample (dark-ish, but using your colors) */
+.hero-clean-btn{
+  width: fit-content;
+  padding: 14px 28px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 800;
+  color: #fff;
+  background: linear-gradient(135deg, var(--blue), var(--green));
+  box-shadow: 0 16px 35px rgba(2,35,60,.18);
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+.hero-clean-btn:hover{
+  transform: translateY(-2px);
+  box-shadow: 0 22px 45px rgba(2,35,60,.24);
+}
+
+/* RIGHT IMAGE */
+.hero-clean-right{
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  justify-content: stretch;
+  overflow: hidden;
+  border-left: 1px solid rgba(15,23,42,.08);
+}
+
+/* HERO section spacing so image won't touch navbar */
+.hero-clean{
+  padding: 60px 0;   /* ✅ creates top + bottom gap */
+  background: #f7fbff;
+}
+
+/* make hero height flexible (not full screen) */
+.hero-clean-wrap{
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;          /* ✅ center vertically */
+  gap: 26px;                    /* ✅ space between text and image */
+  min-height: auto;             /* ✅ remove big height */
+}
+
+/* left content padding adjusted */
+.hero-clean-left{
+  padding: 0;                   /* ✅ controlled by section padding now */
+}
+
+/* RIGHT IMAGE BOX -> medium height card */
+.hero-clean-right{
+  border-left: 0;               /* ✅ remove frame border */
+  border-radius: 22px;          /* ✅ card look */
+  overflow: hidden;
+  height: 360px;                /* ✅ medium image height */
+  box-shadow: 0 18px 45px rgba(2,35,60,.14);
+  border: 1px solid rgba(15,23,42,.10);
+  background: #fff;
+}
+
+/* image inside */
+.hero-clean-right img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* overlay stays inside the image card */
+.hero-clean-right::after{
+  border-radius: 22px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 992px){
+  .hero-clean{
+    padding: 45px 0;
+  }
+
+  .hero-clean-wrap{
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .hero-clean-right{
+    height: 320px;  /* medium on tablet */
+  }
+}
+
+@media (max-width: 576px){
+  .hero-clean{
+    padding: 38px 0;
+  }
+
+  .hero-clean-right{
+    height: 260px;  /* medium on mobile */
+    border-radius: 18px;
+  }
+
+  .hero-clean-right::after{
+    border-radius: 18px;
+  }
+}
+
+/* subtle overlay glow (brand themed) */
+.hero-clean-right::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:
+    radial-gradient(700px 420px at 20% 20%, rgba(73,169,66,.18), transparent 60%),
+    radial-gradient(700px 420px at 80% 25%, rgba(30,111,168,.18), transparent 65%),
+    linear-gradient(180deg, rgba(0,0,0,.04), rgba(0,0,0,.18));
+  pointer-events:none;
+}
+
+/* =========================
+   RESPONSIVE
+   ========================= */
+@media (max-width: 992px){
+  .hero-clean-wrap{
+    grid-template-columns: 1fr;
+    min-height: auto;
+  }
+
+  .hero-clean-left{
+    padding: 60px 0 24px;
+  }
+
+  .hero-clean-right{
+    border-left: 0;
+    border-top: 1px solid rgba(15,23,42,.08);
+    height: 360px;
+  }
+}
+
+@media (max-width: 576px){
+  .hero-clean-left{
+    padding: 50px 0 18px;
+  }
+
+  .hero-clean-right{
+    height: 280px;
+  }
+
+  .hero-clean-btn{
+    width: 100%;
+    text-align: center;
+    justify-content: center;
+    border-radius: 12px;
+  }
+}
+
+
     /* =========================
        COUNTDOWN (RESPONSIVE)
     ========================== */
@@ -314,7 +638,7 @@
       position:absolute; inset:0;
       padding:1px;
       border-radius: 26px;
-      background: linear-gradient(90deg, rgba(30,111,168,.65), rgba(73,169,66,.65));
+      background: linear-gradient(90deg, rgba(141, 231, 123, 0.65), rgba(73,169,66,.65));
       -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
       -webkit-mask-composite: xor;
       mask-composite: exclude;
@@ -332,7 +656,7 @@
     }
     .about-pill{
       position:absolute;
-      top: -18px;
+      top: 8px;
       left: 34px;
       display:flex;
       align-items:center;
@@ -374,7 +698,7 @@
       border-radius: 18px;
       overflow:hidden;
       background: #fff;
-      border: 1px solid rgba(30,111,168,.18);
+      border: 1px solid rgba(5, 238, 102, 0.18);
       box-shadow: 0 18px 45px rgba(2,35,60,.10);
       position: relative;
     }
@@ -383,7 +707,7 @@
     .about-divider{
       height: 1px;
       margin: 28px 0 34px;
-      background: linear-gradient(90deg, transparent, rgba(30,111,168,.25), rgba(73,169,66,.25), transparent);
+      background: linear-gradient(90deg, transparent, rgba(74, 168, 30, 0.25), rgba(73,169,66,.25), transparent);
       position: relative;
       z-index: 1;
     }
@@ -430,6 +754,136 @@
       background-clip: text;
       color: transparent;
     }
+
+
+
+    /* =========================
+   ABOUT + MISSION RESPONSIVE
+   (ADD ONLY – NO CHANGES ABOVE)
+========================= */
+
+/* Tablet */
+@media (max-width: 992px){
+
+  .about-shell{
+    padding: 62px 22px 26px; /* keep extra top space for pill */
+  }
+
+  .about-pill{
+    left: 18px;
+    top: 10px;
+    padding: 12px 18px;
+    gap: 14px;
+    font-size: .95rem;
+  }
+
+  .about-inner{
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .about-img img{
+    height: 240px;
+  }
+
+  .about-divider{
+    margin: 22px 0 28px;
+  }
+
+  .mission-inner{
+    grid-template-columns: 1fr;
+    gap: 22px;
+    padding-top: 46px; /* space for mission pill */
+  }
+
+  .mission-pill{
+    position: absolute;
+    top: 6px;
+    right: 0;
+    padding: 12px 18px;
+    gap: 14px;
+    font-size: .95rem;
+  }
+
+  .mission-media img{
+    height: 240px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 576px){
+
+  .about-wrap{
+    padding: 54px 0;
+  }
+
+  .about-shell{
+    padding: 68px 16px 20px;
+    border-radius: 20px;
+  }
+
+  .about-pill{
+    left: 12px;
+    top: 10px;
+    padding: 10px 14px;
+    gap: 10px;
+    font-size: .9rem;
+  }
+
+  .about-pill .arrow,
+  .mission-pill .arrow{
+    width: 30px;
+    height: 30px;
+  }
+
+  .about-left p,
+  .mission-text p{
+    font-size: 1rem;
+    line-height: 1.7;
+  }
+
+  .about-img,
+  .mission-media{
+    border-radius: 16px;
+  }
+
+  .about-img img,
+  .mission-media img{
+    height: 210px;
+  }
+
+  .mission-pill{
+    left: 0;
+    right: auto;
+    top: 6px;
+    padding: 10px 14px;
+    gap: 10px;
+    font-size: .9rem;
+  }
+
+  .mission-inner{
+    padding-top: 52px;
+  }
+}
+
+/* Very small phones */
+@media (max-width: 400px){
+
+  .about-shell{
+    padding: 72px 14px 18px;
+  }
+
+  .about-pill,
+  .mission-pill{
+    max-width: calc(100% - 24px);
+    white-space: nowrap;
+  }
+
+  .about-img img,
+  .mission-media img{
+    height: 190px;
+  }
+}
 
     /* =========================
        GALLERY + MODAL (ZOOM)
@@ -495,7 +949,7 @@
        VIDEO (NEXT SECTION)
     ========================== */
     .video-section{
-      background: linear-gradient(180deg, #f7fbff, #ffffff);
+      background: linear-gradient(180deg, #dff1e5, #80c77b);
     }
     .video-grid{
       display: grid;
@@ -580,6 +1034,7 @@
       background: rgba(255,255,255,.85);
       border: 1px solid var(--border);
       border-radius: var(--radius);
+      border-color: #49a942;
       padding: 18px;
       box-shadow: 0 8px 24px rgba(2, 35, 60, 0.06);
     }
@@ -601,8 +1056,8 @@
     }
     .contact-form input:focus,
     .contact-form textarea:focus{
-      border-color: rgba(30,111,168,.45);
-      box-shadow: 0 0 0 4px rgba(30,111,168,.12);
+      border-color: rgba(30, 168, 111, 0.45);
+      box-shadow: 0 0 0 4px rgba(62, 168, 30, 0.12);
     }
     .btn{
       display:inline-flex;
@@ -631,7 +1086,7 @@
     .site-footer{
       background:
         radial-gradient(900px 300px at 20% 0%, rgba(73,169,66,.15), transparent 60%),
-        radial-gradient(900px 300px at 80% 0%, rgba(30,111,168,.18), transparent 60%),
+        radial-gradient(900px 300px at 80% 0%, rgba(218, 228, 235, 0.18), transparent 60%),
         #050b14;
       color: #e5eef7;
       margin-top: 80px;
@@ -642,7 +1097,7 @@
       gap: 28px;
       padding: 70px 0 50px;
     }
-    .footer-brand img{ height: 58px; margin-bottom: 14px; }
+    .footer-brand img{ height: 58px; margin-bottom: 14px; margin-top: 50px; }
     .footer-text{ color: rgba(255,255,255,.75); line-height: 1.7; font-size: .95rem; }
 
     .site-footer h4{
@@ -691,6 +1146,56 @@
       font-size: .9rem;
       color: rgba(255,255,255,.7);
     }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    /* =========================
+   FOOTER WAVY TOP
+========================= */
+/* make wave visible by using page bg color */
+.site-footer{
+  position: relative;
+  overflow: hidden;
+}
+
+/* wave uses your page bg (#f6fbff) so it contrasts with dark footer */
+.site-footer::before{
+  content:"";
+  position:absolute;
+  top:-1px;
+  left:0;
+  width:100%;
+  height:130px;
+  z-index:1;
+
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 140'%3E%3Cpath fill='%23f6fbff' d='M0,64L48,74.7C96,85,192,107,288,101.3C384,96,480,64,576,53.3C672,43,768,53,864,64C960,75,1056,85,1152,80C1248,75,1344,53,1392,42.7L1440,32L1440,0L0,0Z'/%3E%3C/svg%3E") no-repeat top center;
+
+  background-size: cover;
+}
+
+/* keep footer content above wave */
+.site-footer .footer-top,
+.site-footer .footer-bottom{
+  position: relative;
+  z-index: 2;
+}
+
+
 
     /* =========================
        RESPONSIVE BREAKPOINTS
@@ -766,3 +1271,97 @@
       .footer-bottom{ padding: 16px 12px; font-size: .85rem; }
       .about-pill{ left: 18px; }
     }
+
+
+
+
+  
+    /* =========================
+   SCROLL REVEAL ANIMATION
+========================= */
+.reveal{
+  opacity: 0;
+  transform: translateY(26px);
+  transition: opacity .7s ease, transform .7s ease;
+  will-change: opacity, transform;
+}
+
+.reveal.show{
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* optional: slight delay variations */
+.reveal.delay-1{ transition-delay: .10s; }
+.reveal.delay-2{ transition-delay: .20s; }
+.reveal.delay-3{ transition-delay: .30s; }
+
+/* reduce motion for accessibility */
+@media (prefers-reduced-motion: reduce){
+  .reveal, .reveal.show{
+    transition: none;
+    transform: none;
+    opacity: 1;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* modal */
+.img-modal{
+  display:none;
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(0,0,0,.88);
+  backdrop-filter: blur(4px);
+  align-items: center;
+  justify-content: center;
+}
+
+/* image */
+.img-modal-content{
+  max-width: 90%;
+  max-height: 85vh;
+  border-radius: 14px;
+  box-shadow: 0 25px 60px rgba(0,0,0,.5);
+}
+
+/* ✅ CLOSE BUTTON */
+.img-close{
+  position: fixed;          /* fixed so it stays top-right */
+  top: 18px;
+  right: 22px;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 34px;
+  line-height: 1;
+  cursor: pointer;
+  z-index: 10000;           /* above modal image */
+  color: #fff;
+  background: rgba(255,255,255,.12);
+  border: 1px solid rgba(255,255,255,.22);
+  transition: transform .2s ease, background .2s ease, opacity .2s ease;
+}
+
+.img-close:hover{
+  transform: scale(1.08);
+  background: rgba(255,255,255,.2);
+  opacity: .95;
+}

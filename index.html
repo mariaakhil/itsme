@@ -21,7 +21,7 @@
 
       <!-- Logo -->
       <a class="brand" href="#home" aria-label="Go to Home">
-        <img src="logo.jpeg" alt="ONE STEP Logo" class="brand-logo">
+        <img src="logonew.png" alt="ONE STEP Logo" class="brand-logo">
       </a>
 
       <!-- CSS-only hamburger -->
@@ -42,51 +42,48 @@
     </nav>
   </header>
 
+
+<a
+  href="https://wa.me/91XXXXXXXXXX"
+  class="whatsapp-float"
+  target="_blank"
+  aria-label="Chat on WhatsApp">
+  <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+
   <!-- ===== HOME ===== -->
-  <section id="home" class="section home">
-    <div class="container">
-      <div class="home-grid">
-        <div class="home-text">
-          <p class="pill">TOGETHER, ONE STEP AT A TIME</p>
-          <h1>Welcome to <span class="grad-text">ONE STEP</span></h1>
-          <p class="muted">
-            A clean single-page website layout using your logo color combination.
-            Use this as your base and replace text/images as needed.
-          </p>
+<section id="hero" class="hero-clean reveal">
+  <div class="container hero-clean-wrap">
 
-          <div class="cta-row">
-            <a class="btn" href="#contact">Get In Touch</a>
-            <a class="btn outline" href="#about">Learn More</a>
-          </div>
-        </div>
+    <!-- LEFT CONTENT -->
+    <div class="hero-clean-left">
+      <p class="hero-kicker">One Time</p>
 
-        <div class="home-card">
-          <div class="home-card-inner">
-            <h3>Trivandrum</h3>
-            <p class="muted">
-              Professional, modern, responsive design with smooth scrolling navigation.
-            </p>
-            <div class="mini-stats">
-              <div class="stat">
-                <span class="stat-num">01</span>
-                <span class="stat-text">Single Page</span>
-              </div>
-              <div class="stat">
-                <span class="stat-num">05</span>
-                <span class="stat-text">Sections</span>
-              </div>
-              <div class="stat">
-                <span class="stat-num">100%</span>
-                <span class="stat-text">Responsive</span>
-              </div>
-            </div>
-          </div>
-        </div>
+      <h1 class="hero-clean-title">
+        Together, We Move Forward<br>
+        <span class="hero-grad">One Step at a Time</span>
+      </h1>
 
-      </div>
+      <p class="hero-clean-text">
+        ONE STEP is a community-driven initiative focused on support, care, and meaningful action.
+        Through trust and consistency, we help people move forward step-by-step and build a stronger
+        community together.
+      </p>
+
+      <a href="#about" class="hero-clean-btn">Read More</a>
     </div>
-  </section>
-<section class="countdown-wrap" id="countdown">
+
+    <!-- RIGHT IMAGE -->
+    <div class="hero-clean-right">
+      <img src="running.jpg" alt="ONE STEP Hero Image">
+    </div>
+
+  </div>
+</section>
+
+
+<section class="countdown-wrap reveal" id="countdown">
   <div class="container">
     <h2 class="cd-title">NEXT MARATHON DAY</h2>
 
@@ -115,8 +112,8 @@
 </section>
 
 <!-- ===== ABOUT ===== -->
-<section id="about" class="about-wrap">
-    <h1 style="text-align: center;">About Us</h1>
+<section id="about" class="about-wrap reveal">
+    <h1 style="text-align: center;"  class="title-green">About Us</h1>
   <div class="about-shell container">
 
     <!-- top pill tab -->
@@ -141,7 +138,7 @@
       <!-- RIGHT IMAGE -->
       <div class="about-right">
         <div class="about-img">
-          <img src="team.jpg" alt="About ONE STEP">
+          <img src="about.jpg" alt="About ONE STEP">
         </div>
       </div>
     </div>
@@ -180,13 +177,67 @@
 
   </div>
 </section>
+<!-- ===== VIDEO SECTION ===== -->
+<section id="videos" class="section video-section reveal">
+  <div class="container-fluid">
+    <div class="section-head">
+      <h2 style="text-align: center;"  class="title-green">Event Highlights</h2>
+      <p class="muted" style="text-align: center;">Watch moments from our journey.</p>
+    </div>
+
+    <div class="video-grid">
+      <!-- Video Thumbnail Card -->
+      <div class="video-card" data-video="videos/event.mp4">
+        <video muted preload="metadata">
+          <source src="video.mp4" type="video/mp4">
+        </video>
+        <div class="video-overlay">
+          <span class="play-btn">▶</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- ===== VIDEO MODAL ===== -->
+<div class="video-modal" id="videoModal">
+  <span class="video-close">&times;</span>
+  <video id="videoPlayer" controls></video>
+</div>
+
+
+
+  <!-- ===== GALLERY ===== -->
+<section id="gallery" class="section gallery reveal">
+  <div class="container">
+    <div class="section-head">
+      <h2 style="text-align: center;"  class="title-green">Gallery</h2>
+      <p class="muted" style="text-align: center;">Click on an image to view it.</p>
+    </div>
+
+    <div class="gallery-grid">
+      <img src="gallery.jpg" alt="Gallery Image" class="g-img">
+      <img src="images.jpg" alt="Gallery Image" class="g-img">
+      <img src="run.jpg" alt="Gallery Image" class="g-img">
+      <img src="running.jpg" alt="Gallery Image" class="g-img">
+      <img src="about.jpg" alt="Gallery Image" class="g-img">
+      <img src="mission.jpg" alt="Gallery Image" class="g-img">
+    </div>
+  </div>
+</section>
+
+<!-- ===== IMAGE MODAL ===== -->
+<div class="img-modal" id="imgModal">
+  <span class="img-close">&times;</span>
+  <img class="img-modal-content" id="imgModalContent">
+</div>
+
 
 
 
   <!-- ===== HERO SECTION ===== -->
- <section id="hero" class="hero-pro">
+<section id="hero" class="hero-pro reveal">
   <!-- change image path here -->
-  <div class="hero-bg" style="background-image:url('images/hero-marathon.jpg');"></div>
+  <div class="hero-bg" style="background-image:url('run.jpg');"></div>
 
   <!-- overlays -->
   <div class="hero-overlay"></div>
@@ -207,65 +258,15 @@
   </div>
 </section>
 
-  <!-- ===== GALLERY ===== -->
- <section id="gallery" class="section gallery">
-  <div class="container">
-    <div class="section-head">
-      <h2>Gallery</h2>
-      <p class="muted">Click on an image to view it.</p>
-    </div>
 
-    <div class="gallery-grid">
-      <img src="images/g1.jpg" alt="Gallery Image" class="g-img">
-      <img src="images/g2.jpg" alt="Gallery Image" class="g-img">
-      <img src="images/g3.jpg" alt="Gallery Image" class="g-img">
-      <img src="images/g4.jpg" alt="Gallery Image" class="g-img">
-      <img src="images/g5.jpg" alt="Gallery Image" class="g-img">
-      <img src="images/g6.jpg" alt="Gallery Image" class="g-img">
-    </div>
-  </div>
-</section>
-
-<!-- ===== IMAGE MODAL ===== -->
-<div class="img-modal" id="imgModal">
-  <span class="img-close">&times;</span>
-  <img class="img-modal-content" id="imgModalContent">
-</div>
-<!-- ===== VIDEO SECTION ===== -->
-<section id="videos" class="section video-section">
-  <div class="container">
-    <div class="section-head">
-      <h2>Event Highlights</h2>
-      <p class="muted">Watch moments from our journey.</p>
-    </div>
-
-    <div class="video-grid">
-      <!-- Video Thumbnail Card -->
-      <div class="video-card" data-video="videos/event.mp4">
-        <video muted preload="metadata">
-          <source src="video.mp4" type="video/mp4">
-        </video>
-        <div class="video-overlay">
-          <span class="play-btn">▶</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ===== VIDEO MODAL ===== -->
-<div class="video-modal" id="videoModal">
-  <span class="video-close">&times;</span>
-  <video id="videoPlayer" controls></video>
-</div>
 
 
   <!-- ===== CONTACT ===== -->
-  <section id="contact" class="section contact">
+  <section id="contact" class="section contact reveal">
     <div class="container">
       <div class="section-head">
-        <h2>Contact Us</h2>
-        <p class="muted">Add your phone, email, and address.</p>
+        <h2  class="title-green" style="text-align: center;">Contact Us</h2>
+        <p class="muted" style="text-align: center;">Add your phone, email, and address.</p>
       </div>
 
       <div class="contact-grid">
@@ -291,13 +292,13 @@
 
   <!-- ===== FOOTER ===== -->
  <!-- ===== FOOTER ===== -->
-<footer class="site-footer">
+<footer class="site-footer reveal">
   <div class="footer-top container">
 
     <!-- Brand / About -->
     <div class="footer-col">
       <div class="footer-brand">
-        <img src="logo.jpeg" alt="ONE STEP Logo">
+        <img src="logonew.png" alt="ONE STEP Logo" class="brand-logo">
       </div>
       <p class="footer-text">
         ONE STEP is dedicated to supporting communities and individuals,
@@ -328,7 +329,7 @@
     </div>
 
     <!-- Social -->
-    <div class="footer-col">
+    <div class="footer-col" style="margin-top: 20px;">
       <h4>Follow Us</h4>
       <div class="footer-social">
   <a href="#" aria-label="Facebook">
@@ -358,30 +359,12 @@
 
   <!-- optional tiny script just for year (remove if you want strictly no JS) -->
   <script>
-    document.getElementById("year").textContent = new Date().getFullYear();
- 
-  const modal = document.getElementById("imgModal");
-  const modalImg = document.getElementById("imgModalContent");
-  const closeBtn = document.querySelector(".img-close");
-
-  document.querySelectorAll(".g-img").forEach(img => {
-    img.addEventListener("click", () => {
-      modal.style.display = "flex";
-      modalImg.src = img.src;
-    });
-  });
-
-  closeBtn.onclick = () => modal.style.display = "none";
-
-  modal.onclick = (e) => {
-    if (e.target === modal) modal.style.display = "none";
-  };
+  
 
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape") modal.style.display = "none";
   });
-</script>
-<script>
+
   const videoCards = document.querySelectorAll(".video-card");
   const videoModal = document.getElementById("videoModal");
   const videoPlayer = document.getElementById("videoPlayer");
@@ -411,7 +394,59 @@
   document.addEventListener("keydown", (e) => {
     if(e.key === "Escape") closeVideo();
   });
+
+  // Scroll reveal
+  const revealEls = document.querySelectorAll(".reveal");
+
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if(entry.isIntersecting){
+        entry.target.classList.add("show");
+        io.unobserve(entry.target); // animate once
+      }
+    });
+  }, { threshold: 0.12 });
+
+  revealEls.forEach(el => io.observe(el));
+
+
+
+
+  const modal = document.getElementById("imgModal");
+  const modalImg = document.getElementById("imgModalContent");
+  const closeBtn = document.querySelector(".img-close");
+
+  // open
+  document.querySelectorAll(".g-img").forEach(img => {
+    img.addEventListener("click", () => {
+      modal.style.display = "flex";
+      modalImg.src = img.src;
+    });
+  });
+
+  // close button
+  closeBtn.addEventListener("click", () => {
+    modal.style.display = "none";
+    modalImg.src = "";
+  });
+
+  // click outside image closes
+  modal.addEventListener("click", (e) => {
+    if (e.target === modal) {
+      modal.style.display = "none";
+      modalImg.src = "";
+    }
+  });
+
+  // ESC closes
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") {
+      modal.style.display = "none";
+      modalImg.src = "";
+    }
+  });
 </script>
+
 
 </body>
 </html>
